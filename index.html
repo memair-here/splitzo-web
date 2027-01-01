@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Splitzo</title>
-  <!-- Browser Tab Icon (Favicon) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237C3AED'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./logo.png?v=2" />
+  <link rel="apple-touch-icon" href="./logo.png?v=2" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     .hero-glow {
@@ -19,7 +19,7 @@
   <header class="w-full border-b border-white/[0.06] bg-[#09090B]/80 backdrop-blur-md">
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-2.5">
-        <span class="w-7 h-7 rounded-lg bg-violet-600/20 border border-violet-500/30 flex items-center justify-center text-violet-400 text-xs font-bold">S</span>
+        <img src="./logo.png?v=2" alt="Splitzo" class="w-7 h-7 rounded-lg object-cover border border-white/10" />
         <span class="text-sm font-semibold tracking-tight text-white">Splitzo</span>
       </a>
       <div class="flex items-center gap-5">
@@ -86,9 +86,12 @@
       <div class="w-full max-w-[320px] rounded-[28px] p-2.5 bg-gradient-to-b from-white/[0.12] to-white/[0.03] shadow-2xl">
         <div class="rounded-[22px] bg-[#0D0D10] border border-white/[0.07] p-5 space-y-5">
           <div class="flex items-center justify-between">
-            <div>
-              <p class="text-[11px] uppercase tracking-wider text-zinc-500">Splitzo App</p>
-              <p class="text-sm font-semibold text-white mt-0.5">Tab Overview</p>
+            <div class="flex items-center gap-2.5">
+              <img src="./logo.png?v=2" alt="Splitzo icon" class="w-8 h-8 rounded-lg object-cover border border-white/10" />
+              <div>
+                <p class="text-[11px] uppercase tracking-wider text-zinc-500">Splitzo App</p>
+                <p class="text-sm font-semibold text-white">Tab Overview</p>
+              </div>
             </div>
             <span class="text-[11px] px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
               No Signal Needed
@@ -135,15 +138,11 @@
     </div>
   </footer>
 
-  <!-- Ticketwala-style Tab Switch Title -->
+  <!-- Tab Switch Alert -->
   <script>
     const originalTitle = document.title;
     document.addEventListener("visibilitychange", () => {
-      if (document.hidden) {
-        document.title = "🥺 Don't you wanna split?";
-      } else {
-        document.title = originalTitle;
-      }
+      document.title = document.hidden ? "🥺 Don't you wanna split?" : originalTitle;
     });
   </script>
 
