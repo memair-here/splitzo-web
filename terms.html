@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms & Conditions - Splitzo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#09090B] text-zinc-100 antialiased min-h-screen flex flex-col justify-between">
+
+  <header class="max-w-3xl w-full mx-auto px-6 pt-8 flex items-center justify-between">
+    <a href="index.html" class="text-lg font-bold tracking-tight hover:text-violet-400 transition">Splitzo</a>
+    <a href="index.html" class="text-xs px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/15 transition">
+      Back
+    </a>
+  </header>
+
+  <main class="max-w-3xl w-full mx-auto px-6 py-12">
+    <div class="mb-10">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Terms &amp; Conditions</h1>
+      <p class="mt-2 text-xs text-zinc-500">Effective Date: January 1, 2027</p>
+    </div>
+
+    <div class="space-y-8 text-sm text-zinc-300 leading-relaxed">
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">1. Acceptance of Terms</h2>
+        <p>By installing, accessing, or using Splitzo (the "App"), you agree to be bound by these Terms and Conditions. If you do not agree, do not use the App.</p>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">2. Nature of the Service (No Payment Processing)</h2>
+        <p class="mb-3">Splitzo is an offline-first bill-splitting and IOU tracking tool.</p>
+        <ul class="list-disc pl-5 space-y-2 text-zinc-400">
+          <li>Splitzo does not process, hold, transmit, or settle real money, bank transfers, card payments, or digital wallet balances.</li>
+          <li>Splitzo does not act as a bank, payment gateway, escrow service, or financial institution.</li>
+          <li>All financial calculations, Raast IDs, wallet handles, and payment details shared via QR codes or receipt text are strictly for informational and record-keeping purposes between users. Any actual money transfer takes place outside Splitzo through your chosen bank or payment app.</li>
+        </ul>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">3. Offline Data &amp; Local Storage</h2>
+        <ul class="list-disc pl-5 space-y-2 text-zinc-400">
+          <li>Splitzo stores your saved tabs, host profile, preferred currency, and theme settings locally on your device using browser <code class="text-violet-300 bg-white/5 px-1.5 py-0.5 rounded">localStorage</code> (<code class="text-zinc-300">splitzo_tabs</code>, <code class="text-zinc-300">splitzo_currency</code>, <code class="text-zinc-300">splitzo_theme</code>).</li>
+          <li>Splitzo does not operate a central cloud database and cannot recover deleted or lost data. Clearing your browser cache, uninstalling the PWA, or resetting your device will permanently erase your saved tabs.</li>
+        </ul>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">4. Camera &amp; Location Permissions</h2>
+        <ul class="list-disc pl-5 space-y-2 text-zinc-400">
+          <li><strong class="text-zinc-200">Camera Access:</strong> Splitzo requests camera permission solely to scan QR codes locally on your device using your browser. No photos, videos, or camera feeds are recorded, stored, or uploaded.</li>
+          <li><strong class="text-zinc-200">Location &amp; Maps (Optional):</strong> If you enable the nearby restaurants/shops picker, location data is used only to display nearby places via Google Maps to help pre-fill bill titles.</li>
+        </ul>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">5. User Responsibility &amp; Accuracy</h2>
+        <ul class="list-disc pl-5 space-y-2 text-zinc-400">
+          <li>You are responsible for verifying bill totals, split amounts, currency codes, and recipient payment handles (such as Raast IDs or IBANs) before sending any real money outside the App.</li>
+          <li>Splitzo is not liable for miscalculations entered by users, disputed group expenses, unpaid IOUs between individuals, or misdirected transfers made through third-party banking apps.</li>
+        </ul>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">6. Intellectual Property</h2>
+        <p>The Splitzo name, logo, interface design, and source code remain the property of its creator(s). You may use the App for personal, non-commercial bill splitting unless otherwise licensed in the project repository.</p>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">7. No Warranties &amp; Limitation of Liability</h2>
+        <p>Splitzo is provided on an "as is" and "as available" basis without warranties of any kind. To the fullest extent permitted by law, the creator(s) of Splitzo shall not be liable for any direct, indirect, incidental, or consequential losses arising from your use of the App, including data loss, device issues, or financial disputes between users.</p>
+      </section>
+
+      <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
+        <h2 class="text-base font-semibold text-white mb-2">8. Changes to These Terms</h2>
+        <p>These Terms may be updated as new features are added to Splitzo. Continued use of the App after updates means you accept the revised Terms.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="max-w-3xl w-full mx-auto px-6 py-6 border-t border-white/10 flex items-center justify-between text-xs text-zinc-500">
+    <span>Splitzo</span>
+    <a href="index.html" class="hover:text-zinc-300 transition">Back to Home</a>
+  </footer>
+
+</body>
+</html>
