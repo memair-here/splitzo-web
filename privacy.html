@@ -4,14 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy - Splitzo</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237C3AED'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./logo.png?v=2" />
+  <link rel="apple-touch-icon" href="./logo.png?v=2" />
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-[#09090B] text-zinc-100 antialiased min-h-screen flex flex-col justify-between">
 
   <header class="max-w-3xl w-full mx-auto px-6 pt-8 flex items-center justify-between">
     <a href="index.html" class="flex items-center gap-2.5">
-      <span class="w-7 h-7 rounded-lg bg-violet-600/20 border border-violet-500/30 flex items-center justify-center text-violet-400 text-xs font-bold">S</span>
+      <img src="./logo.png?v=2" alt="Splitzo" class="w-7 h-7 rounded-lg object-cover border border-white/10" />
       <span class="text-sm font-semibold tracking-tight text-white">Splitzo</span>
     </a>
     <a href="index.html" class="text-xs px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/15 transition">
@@ -33,20 +34,20 @@
 
       <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
         <h2 class="text-base font-semibold text-white mb-2">2. Local Browser Storage</h2>
-        <p class="text-zinc-400">All saved tabs, currency preferences, and theme settings remain strictly on your own device via browser <code class="text-violet-300 bg-white/5 px-1.5 py-0.5 rounded">localStorage</code> (<code class="text-zinc-300">splitzo_tabs</code>, <code class="text-zinc-300">splitzo_currency</code>, <code class="text-zinc-300">splitzo_theme</code>). Clearing your browser cache permanently deletes this data.</p>
+        <p class="text-zinc-400">All saved tabs, currency preferences, and theme settings stay strictly on your device via browser <code class="text-violet-300 bg-white/5 px-1.5 py-0.5 rounded">localStorage</code> (<code class="text-zinc-300">splitzo_tabs</code>, <code class="text-zinc-300">splitzo_currency</code>, <code class="text-zinc-300">splitzo_theme</code>). Clearing your browser cache permanently deletes this data.</p>
       </section>
 
       <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
         <h2 class="text-base font-semibold text-white mb-2">3. Camera &amp; Location Usage</h2>
         <ul class="list-disc pl-5 space-y-2 text-zinc-400">
-          <li><strong class="text-zinc-200">Camera:</strong> Used solely inside your browser to scan QR codes locally. No images or video feeds are saved or uploaded.</li>
-          <li><strong class="text-zinc-200">Location (Optional):</strong> Only used when you enable the nearby place picker via Google Maps to help pre-fill bill titles.</li>
+          <li><strong class="text-zinc-200">Camera:</strong> Used locally inside your browser to scan QR codes. No images or video feeds are uploaded.</li>
+          <li><strong class="text-zinc-200">Location (Optional):</strong> Only used when you enable the nearby place picker to help pre-fill bill titles.</li>
         </ul>
       </section>
 
       <section class="p-6 rounded-2xl bg-[#111113] border border-white/10">
         <h2 class="text-base font-semibold text-white mb-2">4. No Tracking or Ads</h2>
-        <p class="text-zinc-400">Splitzo does not run third-party advertising networks, behavioral trackers, or payment-monitoring scripts.</p>
+        <p class="text-zinc-400">Splitzo does not run third-party ad networks, behavioral trackers, or payment-monitoring scripts.</p>
       </section>
     </div>
   </main>
@@ -59,6 +60,7 @@
     </div>
   </footer>
 
+  <!-- Tab Switch Alert -->
   <script>
     const originalTitle = document.title;
     document.addEventListener("visibilitychange", () => {
