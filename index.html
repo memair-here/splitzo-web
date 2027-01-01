@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Splitzo</title>
+  <!-- Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237C3AED'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     .hero-glow {
@@ -13,14 +15,16 @@
 </head>
 <body class="bg-[#09090B] text-zinc-100 antialiased min-h-screen flex flex-col justify-between hero-glow">
 
+  <!-- Top Bar -->
   <header class="w-full border-b border-white/[0.06] bg-[#09090B]/80 backdrop-blur-md">
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5">
+      <a href="index.html" class="flex items-center gap-2.5">
         <span class="w-7 h-7 rounded-lg bg-violet-600/20 border border-violet-500/30 flex items-center justify-center text-violet-400 text-xs font-bold">S</span>
         <span class="text-sm font-semibold tracking-tight text-white">Splitzo</span>
       </a>
       <div class="flex items-center gap-5">
         <a href="terms.html" class="text-xs text-zinc-400 hover:text-white transition">Terms</a>
+        <a href="privacy.html" class="text-xs text-zinc-400 hover:text-white transition">Privacy</a>
         <a href="#install" class="text-xs font-medium px-3.5 py-2 rounded-lg bg-white text-zinc-950 hover:bg-zinc-200 transition">
           Get App
         </a>
@@ -28,6 +32,7 @@
     </div>
   </header>
 
+  <!-- Main Content -->
   <main class="max-w-5xl w-full mx-auto px-6 py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center">
 
     <div class="lg:col-span-7 text-center lg:text-left">
@@ -48,7 +53,7 @@
       </p>
 
       <div id="install" class="mt-8 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-3">
-        <a href="https://YOUR-SPLITZO-APP-URL.vercel.app" target="_blank" rel="noopener noreferrer"
+        <a href="https://memair-here.github.io/splitzo-app/" target="_blank" rel="noopener noreferrer"
            class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-xl bg-violet-600 hover:bg-violet-500 active:scale-[0.98] transition text-sm font-semibold text-white">
           Install / Open App
         </a>
@@ -109,7 +114,7 @@
             <span class="w-2 h-2 rounded-full bg-violet-400"></span>
           </div>
 
-          <a href="https://YOUR-SPLITZO-APP-URL.vercel.app" target="_blank" rel="noopener noreferrer"
+          <a href="https://memair-here.github.io/splitzo-app/" target="_blank" rel="noopener noreferrer"
              class="block w-full py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.1] border border-white/10 text-center text-xs font-medium text-white transition">
             Launch Inside App
           </a>
@@ -119,12 +124,28 @@
 
   </main>
 
+  <!-- Footer -->
   <footer class="w-full border-t border-white/[0.06]">
     <div class="max-w-5xl mx-auto px-6 py-5 flex items-center justify-between text-xs text-zinc-500">
       <span>Splitzo</span>
-      <a href="terms.html" class="hover:text-zinc-300 transition">Terms</a>
+      <div class="flex items-center gap-5">
+        <a href="terms.html" class="hover:text-zinc-300 transition">Terms &amp; Conditions</a>
+        <a href="privacy.html" class="hover:text-zinc-300 transition">Privacy Policy</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Ticketwala-style Tab Switch Title -->
+  <script>
+    const originalTitle = document.title;
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        document.title = "🥺 Don't you wanna split?";
+      } else {
+        document.title = originalTitle;
+      }
+    });
+  </script>
 
 </body>
 </html>
